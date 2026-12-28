@@ -338,6 +338,11 @@ locals {
     github-action-version-updater = {
       description = "My version updater GitHub Action."
       topics      = ["ci", "dependencies"]
+      actions_secrets = {
+        plaintext = {
+          GH_TOKEN = var.github_token
+        }
+      }
     }
 
     renovate-config = {
