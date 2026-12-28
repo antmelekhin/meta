@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.0](https://github.com/antmelekhin/meta/compare/v1.13.0...v1.14.0) (2026-12-28)
+
+
+### Features
+
+* add secrets to github-action-version-updater repo ([b07e50a](https://github.com/antmelekhin/meta/commit/b07e50ad12835e1b06a1cf300f25e20c6834865c))
+
 ## [1.13.0](https://github.com/antmelekhin/meta/compare/v1.12.0...v1.13.0) (2026-11-08)
 
 
