@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.0](https://github.com/antmelekhin/meta/compare/v1.14.0...v1.15.0) (2026-12-28)
+
+
+### Features
+
+* move state to hashicorp cloud ([2835390](https://github.com/antmelekhin/meta/commit/2835390c7ebd9ca6ea20d92fe679c4c63892fade))
+
 ## [1.14.0](https://github.com/antmelekhin/meta/compare/v1.13.0...v1.14.0) (2026-12-28)
 
 
